@@ -23,57 +23,57 @@
 <line x1="54" y1="136.67" x2="906" y2="136.67" stroke="rgba(110,168,254,0.12)" stroke-width="1"/>
 <line x1="54" y1="201.33" x2="906" y2="201.33" stroke="rgba(110,168,254,0.12)" stroke-width="1"/>
 <line x1="54" y1="266.00" x2="906" y2="266.00" stroke="rgba(110,168,254,0.12)" stroke-width="1"/>
-  <path d="M 54.00 199.75 L 131.45 226.09 L 208.91 266.00 L 286.36 258.82 L 363.82 176.60 L 441.27 265.20 L 518.73 119.12 L 596.18 171.81 L 673.64 84.00 L 751.09 109.54 L 828.55 217.31 L 906.00 105.55 L 906.00 266.00 L 54.00 266.00 Z" fill="url(#pulseArea)"/>
-  <path d="M 54.00 199.75 L 131.45 226.09 L 208.91 266.00 L 286.36 258.82 L 363.82 176.60 L 441.27 265.20 L 518.73 119.12 L 596.18 171.81 L 673.64 84.00 L 751.09 109.54 L 828.55 217.31 L 906.00 105.55" stroke="url(#pulseLine)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-  <path d="M 54.00 199.75 L 131.45 226.09 L 208.91 266.00 L 286.36 258.82 L 363.82 176.60 L 441.27 265.20 L 518.73 119.12 L 596.18 171.81 L 673.64 84.00 L 751.09 109.54 L 828.55 217.31 L 906.00 105.55" stroke="#EAF4FF" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 54.00 205.33 L 131.45 229.45 L 208.91 266.00 L 286.36 259.42 L 363.82 184.14 L 441.27 265.27 L 518.73 131.51 L 596.18 179.75 L 673.64 99.35 L 751.09 122.74 L 828.55 221.41 L 906.00 84.00 L 906.00 266.00 L 54.00 266.00 Z" fill="url(#pulseArea)"/>
+  <path d="M 54.00 205.33 L 131.45 229.45 L 208.91 266.00 L 286.36 259.42 L 363.82 184.14 L 441.27 265.27 L 518.73 131.51 L 596.18 179.75 L 673.64 99.35 L 751.09 122.74 L 828.55 221.41 L 906.00 84.00" stroke="url(#pulseLine)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M 54.00 205.33 L 131.45 229.45 L 208.91 266.00 L 286.36 259.42 L 363.82 184.14 L 441.27 265.27 L 518.73 131.51 L 596.18 179.75 L 673.64 99.35 L 751.09 122.74 L 828.55 221.41 L 906.00 84.00" stroke="#EAF4FF" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   
-    <circle cx="54.00" cy="199.75" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="54.00" cy="199.75" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="54.00" cy="205.33" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="54.00" cy="205.33" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="131.45" cy="226.09" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="131.45" cy="226.09" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="131.45" cy="229.45" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="131.45" cy="229.45" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
     <circle cx="208.91" cy="266.00" r="5.5" fill="#EAF4FF" opacity="0.95"/>
     <circle cx="208.91" cy="266.00" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="286.36" cy="258.82" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="286.36" cy="258.82" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="286.36" cy="259.42" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="286.36" cy="259.42" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="363.82" cy="176.60" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="363.82" cy="176.60" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="363.82" cy="184.14" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="363.82" cy="184.14" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="441.27" cy="265.20" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="441.27" cy="265.20" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="441.27" cy="265.27" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="441.27" cy="265.27" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="518.73" cy="119.12" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="518.73" cy="119.12" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="518.73" cy="131.51" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="518.73" cy="131.51" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="596.18" cy="171.81" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="596.18" cy="171.81" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="596.18" cy="179.75" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="596.18" cy="179.75" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="673.64" cy="84.00" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="673.64" cy="84.00" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="673.64" cy="99.35" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="673.64" cy="99.35" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="751.09" cy="109.54" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="751.09" cy="109.54" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="751.09" cy="122.74" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="751.09" cy="122.74" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="828.55" cy="217.31" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="828.55" cy="217.31" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="828.55" cy="221.41" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="828.55" cy="221.41" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
 
-    <circle cx="906.00" cy="105.55" r="5.5" fill="#EAF4FF" opacity="0.95"/>
-    <circle cx="906.00" cy="105.55" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
+    <circle cx="906.00" cy="84.00" r="5.5" fill="#EAF4FF" opacity="0.95"/>
+    <circle cx="906.00" cy="84.00" r="14" fill="#2F6FEB" opacity="0.16" filter="url(#glow)"/>
   
   <text x="52" y="286" fill="#C9D1D9" font-size="13" font-family="Segoe UI, Arial, sans-serif">12-week pulse window</text>
-  <text x="782" y="286" fill="#6EA8FE" font-size="13" font-family="Segoe UI, Arial, sans-serif">peak intensity: 228</text>
+  <text x="782" y="286" fill="#6EA8FE" font-size="13" font-family="Segoe UI, Arial, sans-serif">peak intensity: 249</text>
 </svg>
