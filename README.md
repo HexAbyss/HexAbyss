@@ -235,7 +235,10 @@ Systems are built by combining domains under architectural control, not by choos
 </p>
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/HexAbyss/HexAbyss/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HexAbyss/HexAbyss/output/github-battle-city.svg" />
+		<img src="https://raw.githubusercontent.com/HexAbyss/HexAbyss/output/github-battle-city-dark.svg" width="100%" alt="A Battle City match on my contribution graph" />
+	</picture>
 </p>
 
 ---
