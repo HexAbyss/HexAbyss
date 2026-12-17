@@ -55,4 +55,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "battle city"
-          git push origin output
+          # The snake and the profile signals push to this branch at the same time.
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin output && git push origin output && exit 0
+            sleep $((RANDOM % 5 + 2))
+          done
+          exit 1
