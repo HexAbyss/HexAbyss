@@ -7,36 +7,36 @@
     <rect x="24" y="58" width="492" height="10" rx="4"/>
   </clipPath>
   <g clip-path="url(#langBarClip)">
-    <rect x="24.00" y="58" width="146.17" height="10" fill="#555555"/>
-    <rect x="170.17" y="58" width="80.54" height="10" fill="#3572A5"/>
-    <rect x="250.71" y="58" width="76.30" height="10" fill="#3178c6"/>
-    <rect x="327.01" y="58" width="72.65" height="10" fill="#f34b7d"/>
-    <rect x="399.66" y="58" width="59.81" height="10" fill="#dea584"/>
-    <rect x="459.47" y="58" width="28.24" height="10" fill="#f1e05a"/>
-    <rect x="487.72" y="58" width="18.80" height="10" fill="#563d7c"/>
-    <rect x="506.52" y="58" width="7.07" height="10" fill="#e34c26"/>
+    <rect x="24.00" y="58" width="145.61" height="10" fill="#555555"/>
+    <rect x="169.61" y="58" width="80.23" height="10" fill="#3572A5"/>
+    <rect x="249.85" y="58" width="76.01" height="10" fill="#3178c6"/>
+    <rect x="325.86" y="58" width="74.25" height="10" fill="#f34b7d"/>
+    <rect x="400.10" y="58" width="59.59" height="10" fill="#dea584"/>
+    <rect x="459.69" y="58" width="28.13" height="10" fill="#f1e05a"/>
+    <rect x="487.82" y="58" width="18.73" height="10" fill="#563d7c"/>
+    <rect x="506.56" y="58" width="7.04" height="10" fill="#e34c26"/>
     <rect x="513.59" y="58" width="2.41" height="10" fill="#89e051"/>
   </g>
   
   <circle cx="28" cy="82" r="4" fill="#555555"/>
   <text x="42" y="83" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C</text>
-  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">29.5%</text>
+  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">29.4%</text>
 
   <circle cx="28" cy="106" r="4" fill="#3572A5"/>
   <text x="42" y="107" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">Python</text>
-  <text x="166" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">16.3%</text>
+  <text x="166" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">16.2%</text>
 
   <circle cx="28" cy="130" r="4" fill="#3178c6"/>
   <text x="42" y="131" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">TypeScript</text>
-  <text x="166" y="131" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">15.4%</text>
+  <text x="166" y="131" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">15.3%</text>
 
   <circle cx="190" cy="82" r="4" fill="#f34b7d"/>
   <text x="204" y="83" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C++</text>
-  <text x="328" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">14.7%</text>
+  <text x="328" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">15.0%</text>
 
   <circle cx="190" cy="106" r="4" fill="#dea584"/>
   <text x="204" y="107" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">Rust</text>
-  <text x="328" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">12.1%</text>
+  <text x="328" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">12.0%</text>
 
   <circle cx="190" cy="130" r="4" fill="#f1e05a"/>
   <text x="204" y="131" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">JavaScript</text>
