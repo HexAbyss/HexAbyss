@@ -7,28 +7,28 @@
     <rect x="24" y="58" width="492" height="10" rx="4"/>
   </clipPath>
   <g clip-path="url(#langBarClip)">
-    <rect x="24.00" y="58" width="190.72" height="10" fill="#f34b7d"/>
-    <rect x="214.72" y="58" width="104.97" height="10" fill="#555555"/>
-    <rect x="319.70" y="58" width="57.84" height="10" fill="#3572A5"/>
-    <rect x="377.54" y="58" width="54.80" height="10" fill="#3178c6"/>
-    <rect x="432.33" y="58" width="42.96" height="10" fill="#dea584"/>
-    <rect x="475.29" y="58" width="20.28" height="10" fill="#f1e05a"/>
-    <rect x="495.57" y="58" width="13.50" height="10" fill="#563d7c"/>
-    <rect x="509.08" y="58" width="6.00" height="10" fill="#e34c26"/>
-    <rect x="515.08" y="58" width="0.92" height="10" fill="#9ECFFF"/>
+    <rect x="24.00" y="58" width="192.48" height="10" fill="#f34b7d"/>
+    <rect x="216.48" y="58" width="104.32" height="10" fill="#555555"/>
+    <rect x="320.81" y="58" width="57.48" height="10" fill="#3572A5"/>
+    <rect x="378.29" y="58" width="54.46" height="10" fill="#3178c6"/>
+    <rect x="432.74" y="58" width="42.69" height="10" fill="#dea584"/>
+    <rect x="475.43" y="58" width="20.16" height="10" fill="#f1e05a"/>
+    <rect x="495.59" y="58" width="13.42" height="10" fill="#563d7c"/>
+    <rect x="509.01" y="58" width="6.00" height="10" fill="#e34c26"/>
+    <rect x="515.01" y="58" width="0.99" height="10" fill="#9ECFFF"/>
   </g>
   
   <circle cx="28" cy="82" r="4" fill="#f34b7d"/>
   <text x="42" y="83" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C++</text>
-  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">38.5%</text>
+  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">38.8%</text>
 
   <circle cx="28" cy="106" r="4" fill="#555555"/>
   <text x="42" y="107" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C</text>
-  <text x="166" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">21.2%</text>
+  <text x="166" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">21.0%</text>
 
   <circle cx="28" cy="130" r="4" fill="#3572A5"/>
   <text x="42" y="131" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">Python</text>
-  <text x="166" y="131" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">11.7%</text>
+  <text x="166" y="131" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">11.6%</text>
 
   <circle cx="190" cy="82" r="4" fill="#3178c6"/>
   <text x="204" y="83" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">TypeScript</text>
@@ -36,7 +36,7 @@
 
   <circle cx="190" cy="106" r="4" fill="#dea584"/>
   <text x="204" y="107" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">Rust</text>
-  <text x="328" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">8.7%</text>
+  <text x="328" y="107" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">8.6%</text>
 
   <circle cx="190" cy="130" r="4" fill="#f1e05a"/>
   <text x="204" y="131" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">JavaScript</text>
