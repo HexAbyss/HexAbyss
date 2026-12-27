@@ -7,20 +7,20 @@
     <rect x="24" y="58" width="492" height="10" rx="4"/>
   </clipPath>
   <g clip-path="url(#langBarClip)">
-    <rect x="24.00" y="58" width="192.48" height="10" fill="#f34b7d"/>
-    <rect x="216.48" y="58" width="104.32" height="10" fill="#555555"/>
-    <rect x="320.81" y="58" width="57.48" height="10" fill="#3572A5"/>
-    <rect x="378.29" y="58" width="54.46" height="10" fill="#3178c6"/>
-    <rect x="432.74" y="58" width="42.69" height="10" fill="#dea584"/>
-    <rect x="475.43" y="58" width="20.16" height="10" fill="#f1e05a"/>
-    <rect x="495.59" y="58" width="13.42" height="10" fill="#563d7c"/>
+    <rect x="24.00" y="58" width="192.79" height="10" fill="#f34b7d"/>
+    <rect x="216.79" y="58" width="104.21" height="10" fill="#555555"/>
+    <rect x="321.00" y="58" width="57.42" height="10" fill="#3572A5"/>
+    <rect x="378.43" y="58" width="54.40" height="10" fill="#3178c6"/>
+    <rect x="432.83" y="58" width="42.65" height="10" fill="#dea584"/>
+    <rect x="475.47" y="58" width="20.13" height="10" fill="#f1e05a"/>
+    <rect x="495.61" y="58" width="13.41" height="10" fill="#563d7c"/>
     <rect x="509.01" y="58" width="6.00" height="10" fill="#e34c26"/>
     <rect x="515.01" y="58" width="0.99" height="10" fill="#9ECFFF"/>
   </g>
   
   <circle cx="28" cy="82" r="4" fill="#f34b7d"/>
   <text x="42" y="83" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C++</text>
-  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">38.8%</text>
+  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">38.9%</text>
 
   <circle cx="28" cy="106" r="4" fill="#555555"/>
   <text x="42" y="107" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C</text>
