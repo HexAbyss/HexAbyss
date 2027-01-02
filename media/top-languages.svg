@@ -7,20 +7,20 @@
     <rect x="24" y="58" width="492" height="10" rx="4"/>
   </clipPath>
   <g clip-path="url(#langBarClip)">
-    <rect x="24.00" y="58" width="236.95" height="10" fill="#f34b7d"/>
-    <rect x="260.95" y="58" width="84.86" height="10" fill="#555555"/>
-    <rect x="345.81" y="58" width="46.93" height="10" fill="#3572A5"/>
-    <rect x="392.74" y="58" width="44.01" height="10" fill="#3178c6"/>
-    <rect x="436.75" y="58" width="34.50" height="10" fill="#dea584"/>
-    <rect x="471.25" y="58" width="16.29" height="10" fill="#f1e05a"/>
-    <rect x="487.53" y="58" width="13.55" height="10" fill="#7aa2f7"/>
-    <rect x="501.08" y="58" width="10.85" height="10" fill="#563d7c"/>
-    <rect x="511.92" y="58" width="4.08" height="10" fill="#e34c26"/>
+    <rect x="24.00" y="58" width="237.51" height="10" fill="#f34b7d"/>
+    <rect x="261.51" y="58" width="84.68" height="10" fill="#555555"/>
+    <rect x="346.19" y="58" width="46.82" height="10" fill="#3572A5"/>
+    <rect x="393.01" y="58" width="43.91" height="10" fill="#3178c6"/>
+    <rect x="436.92" y="58" width="34.42" height="10" fill="#dea584"/>
+    <rect x="471.34" y="58" width="16.25" height="10" fill="#f1e05a"/>
+    <rect x="487.60" y="58" width="13.52" height="10" fill="#7aa2f7"/>
+    <rect x="501.11" y="58" width="10.82" height="10" fill="#563d7c"/>
+    <rect x="511.93" y="58" width="4.07" height="10" fill="#e34c26"/>
   </g>
   
   <circle cx="28" cy="82" r="4" fill="#f34b7d"/>
   <text x="42" y="83" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C++</text>
-  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">47.5%</text>
+  <text x="166" y="83" fill="#8B949E" font-size="12" font-family="Segoe UI, Arial, sans-serif" dominant-baseline="middle" text-anchor="end">47.6%</text>
 
   <circle cx="28" cy="106" r="4" fill="#555555"/>
   <text x="42" y="107" fill="#F0F6FC" font-size="12.5" font-family="Segoe UI, Arial, sans-serif" font-weight="600" dominant-baseline="middle">C</text>
